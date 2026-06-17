@@ -1,0 +1,17 @@
+{
+  "name": "readme-references",
+  "description": "Dedicated `References` section with entries to link to in README.md files",
+  "keywords": [],
+  "author": {
+    "name": "hh lohmann",
+    "email": "hh.lohmann@gmail.com"
+  },
+  "version": "0.0.1",
+  "license": "CC-BY 4.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hh-lohmann/readme-references.git"
+  },
+  "bugs": "https://github.com/hh-lohmann/readme-references/issues",
+  "homepage": "https://hh-lohmann.github.io/readme-references"
+}
